@@ -22,6 +22,15 @@ a {
   text-decoration: none;
 }
 
+.heading_h2{
+  color: #171100FF;
+  font-family: var(--font-heading);
+  font-size: 3.8rem;
+  font-weight: 700;
+  line-height: 1.26;
+  letter-spacing: -0.76px;
+}
+
 .main_content {
   width: 1140px;
   max-width: calc(100% - 48px);
@@ -264,4 +273,50 @@ a {
 
 .hero .stats strong:nth-child(2) {
   margin-left: 28px;
+}
+
+/* popular */
+/* popular top */
+.popular {
+  padding: 65px 0px;
+  margin-top: 135px;
+}
+
+.popular_top .desc{
+  margin-top: 16px;
+  color: #5f5b53FF;
+  font-size: 1.8rem;
+  line-height: 1.6666666666666667;
+  width: 458px;
+  height: 60px;
+}
+
+.popular_top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popular_top .controls{
+  display: flex;
+  gap: 18px;
+}
+
+.popular_top .control_btn{
+  background: transparent;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+}
+
+.popular_top .control_btn:hover{
+  background-color: var(--primary-color);
+  color: #fff;
+  cursor: pointer;
 }
