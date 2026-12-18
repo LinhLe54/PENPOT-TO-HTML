@@ -424,7 +424,7 @@ a {
   padding: 96px 0px;
 }
 
-.feedback_list{
+.feedback_list {
   display: flex;
   overflow: hidden;
 }
@@ -472,20 +472,68 @@ a {
   cursor: pointer;
 }
 
-.feedback_item .content{
+.feedback_item .content {
   width: 66%;
   margin-left: auto;
 }
 
-.feedback_item blockquote{
-  color: #ffffffFF;
+.feedback_item blockquote {
+  color: #ffffffff;
   font-style: italic;
   font-size: 2.6rem;
   font-weight: 400;
   line-height: 1.54;
 }
 
-.feedback_item .dot.active{
+.feedback_item .dot.active {
   background: var(--primary-color);
   cursor: default;
+}
+
+/* ======================================features================================================================ */
+.features {
+  margin-top: 135px;
+  padding: 65px 0px;
+}
+
+.features .body {
+  display: flex;
+  justify-content: space-between;
+}
+
+.features .images {
+  display: flex;
+  gap: 30px;
+}
+
+.features .images .img {
+  width: 270px;
+  height: 404px;
+  border-radius: 16px;
+}
+
+.features .images .img.lower {
+  margin-top: 34px;
+}
+
+.features .content {
+  width: 41%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.features .content .desc {
+  margin-top: 16px;
+  color: #5f5b53ff;
+  font-size: 1.6rem;
+  line-height: 1.75;
+}
+
+.features .cta_btn{
+  margin-top: 32px;
+  background: var(--primary-color);
+  width: 137px;
+  height: 50px;
+  border-radius: 26px;
 }
