@@ -63,11 +63,11 @@ a {
   overflow: hidden;
 }
 
-.line-clamp.line-2{
-  --line-clamp:2;
+.line-clamp.line-2 {
+  --line-clamp: 2;
 }
 
-.break_all{
+.break_all {
   word-break: break-all;
 }
 
@@ -417,4 +417,68 @@ a {
   background: var(--primary-color);
 }
 
-/* ===========================Tối ưu hoá tiêu đề và miêu tả================================================================== */
+/* ===========================Feedback================================================================== */
+.feedback {
+  margin-top: 200px;
+  background: #2e2100ff;
+  padding: 96px 0px;
+}
+
+.feedback_item {
+  display: flex;
+}
+
+.feedback_item .avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.feedback_item .info .member_name {
+  margin-top: 18px;
+  color: #f7f7f7ff;
+  font-family: var(--font-heading);
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.42;
+}
+
+.feedback_item .info .desc {
+  color: #bfbcb2ff;
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.86;
+}
+
+.feedback_item .info .dots {
+  display: flex;
+  margin-top: 28px;
+  gap: 6px;
+}
+
+.feedback_item .dot {
+  background: #634700ff;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.feedback_item .content{
+  width: 66%;
+  margin-left: auto;
+}
+
+.feedback_item blockquote{
+  color: #ffffffFF;
+  font-style: italic;
+  font-size: 2.6rem;
+  font-weight: 400;
+  line-height: 1.54;
+}
+
+.feedback_item .dot.active{
+  background: var(--primary-color);
+  cursor: default;
+}
