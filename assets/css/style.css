@@ -419,13 +419,20 @@ a {
 
 /* ===========================Feedback================================================================== */
 .feedback {
-  margin-top: 200px;
+  margin-top: 135px;
   background: #2e2100ff;
   padding: 96px 0px;
 }
 
+.feedback_list{
+  display: flex;
+  overflow: hidden;
+}
+
 .feedback_item {
   display: flex;
+  flex-shrink: 0;
+  width: 100%;
 }
 
 .feedback_item .avatar {
@@ -451,7 +458,7 @@ a {
   line-height: 1.86;
 }
 
-.feedback_item .info .dots {
+.feedback_item .dots {
   display: flex;
   margin-top: 28px;
   gap: 6px;
