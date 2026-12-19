@@ -575,13 +575,15 @@ a {
 }
 
 .blogs .blog_list {
+  overflow: hidden;
   display: flex;
   gap: 30px;
   margin-top: 55px;
 }
 
 .blogs .item {
-  width: 33.3%;
+  flex-shrink: 0;
+  width: calc(33.3% - 20px);
   height: 467px;
   border-radius: 16px;
   background: #ffffffff;
@@ -643,8 +645,29 @@ a {
 
 .blogs .item .btn{
   margin-top: 12px;
+  font-size: 1.4rem;
 }
 
 .blogs .item .btn:hover{
   background: var(--primary-color);
+}
+
+.blogs .dots{
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 55px;
+}
+
+.blogs .dot{
+  background-color: #5f5b53FF;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.blogs .dot.active{
+  background: var(--primary-color);
+  cursor: default;
 }
